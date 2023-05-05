@@ -13,3 +13,13 @@
 - We could aim to finish the following by end of next week:
   - Pre-Processing / EDA / Initial Analysis --> Next week 
   - Add Annotations
+
+- Comments by Gerrit from Slack:
+
+Comment to the Tasks on the Git Project:
+
+    I think its fine to define the tasks broadly and then the person working on it can deifne "subtasks" out of that
+    I think its state of the art to use "User stories" when definining/writing tasks in the structure like: 
+
+"User stories are often expressed in a simple sentence, structured as follows:
+“As a [persona], I [want to], [so that].”
